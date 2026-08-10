@@ -1,5 +1,5 @@
 # Stock Video Collector Roadmap
 
-Roadmap for Stock Video Collector - a PyQt6 + Playwright desktop tool that crawls stock-video sites, indexes clips in SQLite+FTS5, and manages concurrent downloads.
+Actionable work only. Historical and completed roadmap material is archived in CHANGELOG.md; blocked work is kept in Roadmap_Blocked.md.
 
-No actionable items remaining. See Roadmap_Blocked.md for items requiring external dependencies or human decisions.
+No actionable roadmap items remain.
